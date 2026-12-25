@@ -2,18 +2,18 @@
 
 I am Artificial Intelligence and Data Science Engineering Student who loves exploring differnt sides of technology and find joy in little things.
 
-## What am upto currently 
+# What am upto currently 
 - Understanding AI , FULL STACK - WEB DEVELOPMENT 
 - Building projects that are intersting and valuable 
 - Learning slowly one step at a time
 
-## Technologies 
+# Technologies 
 - **Languages** : JAVA , PYTHON
 - **Frontend** : HTML , CSS , JAVASCRIPT
 - **Database** : SQL
 - **Tools** : Github, Git , VS code 
 
-## Connect through
+# Connect through
 - **Linkedln** : Tejashri T (www.linkedin.com/in/tejashri-t)
 - **Gmail** : ttejashri246@gmail.com
 - **Github** : you're already here
