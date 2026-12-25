@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there ! This is Tejashri👋 
 
-<!--
-**ttejashri/ttejashri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Artificial Intelligence and Data Science Engineering Student who loves exploring differnt sides of technology and find joy in little things.
 
-Here are some ideas to get you started:
+## What am upto currently 
+~ Understanding AI , FULL STACK - WEB DEVELOPMENT 
+~ Building projects that are intersting and valuable 
+~ Learning slowly one step at a time
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies 
+~ Languages : JAVA , PYTHON
+~ Frontend : HTML , CSS , JAVASCRIPT
+~ Database : SQL
+~ Tools : Github, Git , VS code 
+
+## Connect through
+~ Linkdln : Tejashri T (www.linkedin.com/in/tejashri-t)
+~ Gmail : ttejashri246@gmail.com
+~ Github : you're already here
+
+
