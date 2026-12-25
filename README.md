@@ -1,4 +1,4 @@
-### Hi there ! This is Tejashri👋 
+## Hi there ! This is Tejashri👋 
 
 I am Artificial Intelligence and Data Science Engineering Student who loves exploring differnt sides of technology and find joy in little things.
 
