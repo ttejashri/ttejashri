@@ -1,6 +1,6 @@
 ## Hi there ! This is Tejashri👋 
 
-I am Artificial Intelligence and Data Science Engineering Student who loves exploring differnt sides of technology and find joy in little things.
+I am an Artificial Intelligence and Data Science Engineering Student who loves exploring different sides of technology and finds joy in little things.
 
 # What am upto currently 
 - Understanding AI , FULL STACK - WEB DEVELOPMENT 
